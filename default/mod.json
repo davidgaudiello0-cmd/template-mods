@@ -1,8 +1,8 @@
 {
 	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091"
 	},
 	"id": "myuser.gdps-staff-menu",
 	"name": "GDPS Mod Menu",
