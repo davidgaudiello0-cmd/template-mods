@@ -57,10 +57,9 @@ class $modify(MyPlayLayer, PlayLayer) {
         CCDrawNode* indicatorDot = nullptr;
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) {
-            return false;
-        }
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+    if (!PlayLayer::init(level, dontCreateObjects)) {
+
 
         auto winSize = CCDirector::sharedDirector()->getWinSize();
 
