@@ -57,11 +57,13 @@ class $modify(MyPlayLayer, PlayLayer) {
         CCDrawNode* indicatorDot = nullptr;
     };
 
-    bool init(GJGameLevel* level, bool dontCreateObjects) {
-    if (!PlayLayer::init(level, dontCreateObjects)) {
-
+       bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) {
+            return false;
+        }
 
         auto winSize = CCDirector::sharedDirector()->getWinSize();
+
 
         auto dot = CCDrawNode::create();
         dot->setPosition({ 14.f, winSize.height - 14.f });
